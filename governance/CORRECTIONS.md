@@ -4,3 +4,5 @@
 - 2026-12-26: R-010 author-hosted version contains conflicting reuse notices; it is linked through the definitive DOI rather than reproduced. This describes the specific version, not a determination about the definitive work's license. S-010 remains link-only because separately credited material requires additional rights review. Publication citation roles unchanged.
 
 - 2026-12-26: [Retrospective Delaware source-verification update](../publications/2026-12-07/source-verification-update.md) published separately; dated report matches and remaining source/authentication limitations recorded. The article and redistribution decisions are unchanged.
+
+- 2026-12-26: [Historical source links and access record](../publications/2026-12-07/historical-source-links.md) added for R-001–R-005. New state-hosted BEAD copy, dated report routes, precise Table 15 locator and official 2021 survey-data landing page; unavailable original sources explicitly distinguished from accessible pages. Citation roles and rights decisions unchanged.

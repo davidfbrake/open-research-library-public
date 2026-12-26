@@ -11,7 +11,7 @@ Published sources and follow-up correction. Preserve draft dates and distinguish
 | R-004 | Northstar Digital Literacy | [Source](https://lib.de.us/northstar/) | Lists training opportunities; not evidence of learning gains. |
 | R-005 | Delaware Digital Equity Plan (cover: final January 26, 2024; internal headers: December 2023 draft) | [Source](https://broadband.delaware.gov/contentFolder/pdf/DelawareDigitalEquityPlan.pdf?cache=1748614772995) | Table 15 follow-up to Dec 10 correction; comparisons draw on 2021 NTIA survey. Current linked version has conflicting final/draft labels; the exact historically consulted copy is not verified. See [correction log](../../governance/CORRECTIONS.md). |
 
-See [rights register](../../sources/README.md) and [related materials](../../related-materials/README.md).
+See [rights register](../../sources/README.md), [related materials](../../related-materials/README.md), and [historical source links and access record](historical-source-links.md).
 
 
 [December 26 retrospective source-verification update](source-verification-update.md) — evidence recovered and remaining unresolved findings. No change to the original article.

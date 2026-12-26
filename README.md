@@ -10,6 +10,7 @@ This research library supports *Human Judgment in the AI Workflow* and related w
 - [Related materials](related-materials/README.md) — 13 additional resources, not treated as evidence cited in an article.
 - [Full-text research library](full-text/README.md) — seven complete, unchanged related PDFs (110 pages); individual reuse conditions, attribution and checksums included.
 - [Topic index](topics/README.md)
+- [Research principles and public commitment](governance/RESEARCH_PRINCIPLES.md)
 - [Research and redistribution policy](governance/RESEARCH_POLICY.md)
 - [Corrections and updates](governance/CORRECTIONS.md)
 - [Delaware retrospective source-verification update](publications/2026-12-07/source-verification-update.md)

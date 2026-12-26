@@ -1,6 +1,6 @@
 # David F. Brake — Open Research and Evidence Library
 
-**Public release v1.0 · 2026-12-26**
+**Public release v1.1 · 2026-12-26**
 
 This research library supports *Human Judgment in the AI Workflow* and related work on AI governance, accessibility, learning and responsible human–AI collaboration. The goal is to make sources traceable while respecting authors' and publishers' rights.
 
@@ -12,6 +12,7 @@ This research library supports *Human Judgment in the AI Workflow* and related w
 - [Topic index](topics/README.md)
 - [Research and redistribution policy](governance/RESEARCH_POLICY.md)
 - [Corrections and updates](governance/CORRECTIONS.md)
+- [Delaware retrospective source-verification update](publications/2026-12-07/source-verification-update.md)
 
 All 24 resources are catalogued. Only materials with document-specific redistribution grounds are reproduced; other resources are available through their original links. Copyright and applicable licenses remain with the respective rights holders. No repository-wide license applies to third-party material or original documentation. Preserve attribution, notices, individual conditions and source links. Do not infer endorsement or independent rights to separately credited components.
 

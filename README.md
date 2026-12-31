@@ -2,6 +2,8 @@
 
 **Public release v1.1 · 2026-12-26**
 
+[Professional portfolio — DavidBrake.me](https://davidbrake.me/) · [Browse the on-site research and evidence library](https://davidbrake.me/research.html) · [Publications](https://davidbrake.me/publications.html)
+
 This research library supports *Human Judgment in the AI Workflow* and related work on AI governance, accessibility, learning and responsible human–AI collaboration. The goal is to make sources traceable while respecting authors' and publishers' rights.
 
 ## Browse
